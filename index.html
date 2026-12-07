@@ -26,10 +26,47 @@
     <section aria-labelledby="works-heading">
       <h2 class="section-title" id="works-heading">
         <span>ASCII Works</span>
-        <span class="count">01</span>
+        <span class="count">02</span>
       </h2>
 
       <ul class="list">
+        <li class="card work-card">
+          <div class="work-top">
+            <img
+              class="thumb"
+              src="assets/musashi_thumb.jpg"
+              alt="Musashi Stance Water dot-matrix frame"
+              width="76"
+              height="76"
+            />
+            <div class="work-text">
+              <h3 class="work-title">Musashi — Stance Water</h3>
+              <p class="work-desc">Vagabond · Dot-Matrix &amp; Physics · Python, NumPy · 60 FPS</p>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="action action-primary watch-btn" data-video="assets/musashi_water_slash.mp4" data-title="Musashi — Stance Water">
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v14l11-7-11-7z"/>
+              </svg>
+              <span>Watch</span>
+            </button>
+            <a
+              class="action"
+              href="https://github.com/aladfar/sungurcasina-ascii/tree/main/MUSASHI-WATER-SLASH"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>Source</span>
+            </a>
+          </div>
+        </li>
+
         <li class="card work-card">
           <div class="work-top">
             <img
@@ -46,7 +83,7 @@
           </div>
 
           <div class="actions">
-            <button type="button" class="action action-primary" id="open-video-btn">
+            <button type="button" class="action action-primary watch-btn" data-video="assets/creation_hands.mp4" data-title="Creation of Adam">
               <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M8 5.14v14l11-7-11-7z"/>
               </svg>
@@ -54,7 +91,7 @@
             </button>
             <a
               class="action"
-              href="https://github.com/aladfar/creation_hands_ascii"
+              href="https://github.com/aladfar/sungurcasina-ascii/tree/main/CREATION-HANDS"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -152,22 +189,29 @@
     </footer>
   </main>
 
-  <dialog class="video-modal" id="video-modal" aria-label="Creation of Adam video player">
+  <dialog class="video-modal" id="video-modal" aria-label="Artwork video player">
     <div class="modal-inner">
       <button type="button" class="modal-close" id="close-video-btn" aria-label="Close">×</button>
-      <video id="modal-video" src="assets/creation_hands.mp4" controls playsinline loop preload="none"></video>
+      <video id="modal-video" src="assets/musashi_water_slash.mp4" controls playsinline loop preload="none"></video>
     </div>
   </dialog>
 
   <script>
     const modal = document.getElementById("video-modal");
     const video = document.getElementById("modal-video");
-    const openBtn = document.getElementById("open-video-btn");
     const closeBtn = document.getElementById("close-video-btn");
 
-    openBtn.addEventListener("click", () => {
-      modal.showModal();
-      video.play().catch(() => {});
+    document.querySelectorAll(".watch-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const src = btn.getAttribute("data-video");
+        const title = btn.getAttribute("data-title") || "Artwork video player";
+        if (src && video.getAttribute("src") !== src) {
+          video.setAttribute("src", src);
+        }
+        modal.setAttribute("aria-label", title);
+        modal.showModal();
+        video.play().catch(() => {});
+      });
     });
 
     function closeModal() {
