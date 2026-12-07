@@ -2,63 +2,181 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>sungurcasına</title>
-  <meta name="description" content="Sungurcasına — Engineering, Art & Code. ASCII & creative coding experiments." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2307080a'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-size='18' fill='%23e4e4e7'%3E%3E_%3C/text%3E%3C/svg%3E" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>sungurcasına · @sungurcasina</title>
+  <meta name="description" content="Engineering · Art · Code — ASCII & creative coding experiments." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a0a'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-size='18' fill='%23f2f2f2'%3E%3E_%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container">
-    <header class="intro">
+  <main class="page">
+    <header class="profile">
       <h1>sungurcasına</h1>
-      <p>
+      <p class="handle">@sungurcasina</p>
+      <p class="bio">
         Engineering · Art · Code<br />
         ASCII &amp; creative coding experiments.
       </p>
     </header>
 
-    <section class="works" aria-labelledby="works-heading">
-      <h2 id="works-heading" class="section-label">ASCII Works</h2>
-      <div class="grid">
-        <article class="work-card">
-          <div class="video-frame">
-            <video
-              src="assets/creation_hands.mp4"
-              controls
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="metadata"
-              aria-label="Creation of Adam ASCII animation"
-            ></video>
-          </div>
-          <div class="work-meta">
-            <div class="work-title-row">
-              <h3>Creation of Adam</h3>
-              <a
-                href="https://github.com/aladfar/creation_hands_ascii"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="repo-link"
-              >source ↗</a>
+    <section aria-labelledby="works-heading">
+      <h2 class="section-title" id="works-heading">
+        <span>ASCII Works</span>
+        <span class="count">01</span>
+      </h2>
+
+      <ul class="list">
+        <li class="card work-card">
+          <div class="work-top">
+            <img
+              class="thumb"
+              src="assets/creation_hands_thumb.jpg"
+              alt="Creation of Adam ASCII frame"
+              width="76"
+              height="76"
+            />
+            <div class="work-text">
+              <h3 class="work-title">Creation of Adam</h3>
+              <p class="work-desc">Supernova &amp; Dispersion · Python, NumPy · 60 FPS</p>
             </div>
-            <p>Supernova &amp; Dispersion · Python, NumPy · 60 FPS</p>
           </div>
-        </article>
-      </div>
+
+          <div class="actions">
+            <button type="button" class="action action-primary" id="open-video-btn">
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v14l11-7-11-7z"/>
+              </svg>
+              <span>Watch</span>
+            </button>
+            <a
+              class="action"
+              href="https://github.com/aladfar/creation_hands_ascii"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>Source</span>
+            </a>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <footer class="links" aria-label="Social links">
-      <nav>
-        <a href="https://www.instagram.com/sungurcasina" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.youtube.com/@sungurcasina" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="https://www.tiktok.com/@sungurcasina" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="https://www.linkedin.com/in/enis-sunguro%C4%9Flu-450925300/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/aladfar" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </nav>
+    <section aria-labelledby="links-heading">
+      <h2 class="section-title" id="links-heading">
+        <span>Links</span>
+      </h2>
+
+      <ul class="list">
+        <li>
+          <a class="card link-card" href="https://www.instagram.com/sungurcasina" target="_blank" rel="noopener noreferrer">
+            <svg class="icon link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span class="link-text">
+              <span class="link-title">Instagram</span>
+              <span class="link-sub">@sungurcasina</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="card link-card" href="https://www.youtube.com/@sungurcasina" target="_blank" rel="noopener noreferrer">
+            <svg class="icon link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+            <span class="link-text">
+              <span class="link-title">YouTube</span>
+              <span class="link-sub">@sungurcasina</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="card link-card" href="https://www.tiktok.com/@sungurcasina" target="_blank" rel="noopener noreferrer">
+            <svg class="icon link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+            </svg>
+            <span class="link-text">
+              <span class="link-title">TikTok</span>
+              <span class="link-sub">@sungurcasina</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="card link-card" href="https://www.linkedin.com/in/enis-sunguro%C4%9Flu-450925300/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <span class="link-text">
+              <span class="link-title">LinkedIn</span>
+              <span class="link-sub">Enis Sunguroğlu</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="card link-card" href="https://github.com/aladfar" target="_blank" rel="noopener noreferrer">
+            <svg class="icon link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+            <span class="link-text">
+              <span class="link-title">GitHub</span>
+              <span class="link-sub">aladfar</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>sungurcasına</p>
     </footer>
   </main>
+
+  <dialog class="video-modal" id="video-modal" aria-label="Creation of Adam video player">
+    <div class="modal-inner">
+      <button type="button" class="modal-close" id="close-video-btn" aria-label="Close">×</button>
+      <video id="modal-video" src="assets/creation_hands.mp4" controls playsinline loop preload="none"></video>
+    </div>
+  </dialog>
+
+  <script>
+    const modal = document.getElementById("video-modal");
+    const video = document.getElementById("modal-video");
+    const openBtn = document.getElementById("open-video-btn");
+    const closeBtn = document.getElementById("close-video-btn");
+
+    openBtn.addEventListener("click", () => {
+      modal.showModal();
+      video.play().catch(() => {});
+    });
+
+    function closeModal() {
+      video.pause();
+      modal.close();
+    }
+
+    closeBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+    modal.addEventListener("close", () => video.pause());
+  </script>
 </body>
 </html>
