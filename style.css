@@ -410,3 +410,19 @@ button:focus-visible {
     gap: 10px;
   }
 }
+
+@media (min-width: 960px) {
+  .page {
+    max-width: 1120px;
+  }
+
+  .works-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .action {
+    font-size: 12px;
+    gap: 5px;
+  }
+}
