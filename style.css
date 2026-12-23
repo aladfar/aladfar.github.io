@@ -426,3 +426,23 @@ button:focus-visible {
     gap: 5px;
   }
 }
+
+/* Featured Work */
+.work-featured {
+  grid-column: 1 / -1;
+  border-color: var(--border-strong);
+  background: linear-gradient(135deg, #0d0d0d 0%, #070707 100%);
+}
+
+.featured-badge {
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 2px;
+  padding: 3px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  font: 500 10px/1 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e6e6e6;
+}
