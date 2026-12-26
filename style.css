@@ -701,6 +701,12 @@ button:focus-visible {
   min-height: 2.7em;
 }
 
+.shelf-track .actions:has(> :nth-child(4)) .action {
+  font-size: 10.5px;
+  gap: 4px;
+  padding: 0 2px;
+}
+
 .shelf-track .work-card:hover {
   transform: scale(1.06);
   z-index: 12;
