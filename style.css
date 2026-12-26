@@ -241,6 +241,32 @@ section + section {
   border-color: #f2f2f2;
 }
 
+.action[href*="github.com"] {
+  background: #24292f;
+  border-color: rgba(240, 246, 252, 0.22);
+  color: #f0f6fc;
+}
+
+.action[href*="steamcommunity.com"] {
+  background: #1b2838;
+  border-color: rgba(102, 192, 244, 0.35);
+  color: #66c0f4;
+}
+
+@media (hover: hover) {
+  .action[href*="github.com"]:hover {
+    background: #30363d;
+    border-color: rgba(240, 246, 252, 0.42);
+    color: #ffffff;
+  }
+
+  .action[href*="steamcommunity.com"]:hover {
+    background: #2a475e;
+    border-color: rgba(102, 192, 244, 0.65);
+    color: #ffffff;
+  }
+}
+
 /* Link Cards */
 .link-card {
   display: grid;
