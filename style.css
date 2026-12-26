@@ -253,6 +253,12 @@ section + section {
   color: #66c0f4;
 }
 
+.action[data-wallpaper] {
+  background: #1e1633;
+  border-color: rgba(182, 148, 255, 0.32);
+  color: #cbb2ff;
+}
+
 @media (hover: hover) {
   .action[href*="github.com"]:hover {
     background: #30363d;
@@ -263,6 +269,12 @@ section + section {
   .action[href*="steamcommunity.com"]:hover {
     background: #2a475e;
     border-color: rgba(102, 192, 244, 0.65);
+    color: #ffffff;
+  }
+
+  .action[data-wallpaper]:hover {
+    background: #2b1f4a;
+    border-color: rgba(182, 148, 255, 0.62);
     color: #ffffff;
   }
 }
