@@ -160,10 +160,10 @@ section + section {
 }
 
 .thumb {
-  width: 66px;
-  height: 66px;
+  width: 96px;
+  height: 96px;
   flex: none;
-  border-radius: 10px;
+  border-radius: 12px;
   object-fit: cover;
   background: #050505;
   border: 1px solid var(--border);
