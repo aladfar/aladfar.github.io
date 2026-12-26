@@ -1,7 +1,7 @@
 :root {
   --bg: #0a0a0a;
-  --card: #070707;
-  --card-hover: #0d0d0d;
+  --card: rgba(9, 9, 9, 0.84);
+  --card-hover: rgba(16, 16, 16, 0.92);
   --border: rgba(255, 255, 255, 0.09);
   --border-strong: rgba(255, 255, 255, 0.18);
   --text: #f2f2f2;
@@ -22,11 +22,24 @@ html {
 }
 
 body {
+  position: relative;
   margin: 0;
   background: var(--bg);
   color: var(--text);
   font: 15px/1.45 var(--sans);
   -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(10, 10, 10, 0.25) 0%, rgba(10, 10, 10, 0.92) 78%),
+    url("assets/wallpapers/dervish_spiral_wallpaper.png") center 48% / cover no-repeat;
+  opacity: 0.22;
 }
 
 a {
