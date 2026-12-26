@@ -30,16 +30,23 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-body::before {
-  content: "";
+.bg-video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  pointer-events: none;
+  opacity: 0.28;
+}
+
+.bg-vignette {
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background:
-    radial-gradient(circle at 50% 42%, rgba(10, 10, 10, 0.25) 0%, rgba(10, 10, 10, 0.92) 78%),
-    url("assets/wallpapers/dervish_spiral_wallpaper.png") center 48% / cover no-repeat;
-  opacity: 0.22;
+  background: radial-gradient(circle at 50% 42%, rgba(10, 10, 10, 0.22) 0%, rgba(10, 10, 10, 0.88) 78%);
 }
 
 a {
